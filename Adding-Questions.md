@@ -31,7 +31,7 @@ string question, List<string> answers, int correctAnswer
 > Type: int  
 > desc: The correct number correlating to the list. (Starts at 0). For example if "Good" was the correct answer then the value would be 0. If it was Stop Asking then the value would be 3.  
 > example: 0 
-Overall Examples  
+## Overall Examples  
 ```c#
 private void addQuestions()
     {
