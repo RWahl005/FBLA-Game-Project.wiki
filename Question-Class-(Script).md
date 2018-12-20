@@ -1,3 +1,4 @@
+[Script Link](https://github.com/RWahl005/FBLA-Game-Project/blob/master/Assets/Scripts/Questions/Question.cs)
 ## What is the Question Class?
 The question class basically functions as a variable type. To make a Question you need to construct it using `new Question(...);`. The question is defined when you construct it. Nothing more is need to be done with making the question after you construct it.
 
