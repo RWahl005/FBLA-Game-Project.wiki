@@ -8,7 +8,9 @@ Tuple<var1, var2, var>
 ## Grabbing data from it.
 To get the data use `.item1` for var1, `.item2` for var2, and `.item3` for var3.  
 
-## Functions
+# Store Data Class
+
+## Methods
 ```c#
 addQuestion(ActiveQuestions question, int answer);
 ```
