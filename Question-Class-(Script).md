@@ -19,7 +19,7 @@ Question(string question, List<string> answers, int correctAnswer);
 ## What is this class used for?
 It is used to store the question in a neat and tidy way. Plus it is easy to call upon this class.
 
-## Functions (Methods)
+## Methods
 Layout:  
 Visibility Type Name (Parameters)  
 Description
