@@ -9,8 +9,9 @@ Tuple<var1, var2, var>
 To get the data use `.item1` for var1, `.item2` for var2, and `.item3` for var3.  
 
 # Store Data Class
-
-## Methods
+## Storing Data.
+# Old Documentation (Deprecated methods)
+### Methods
 ```c#
 addQuestion(ActiveQuestions question, int answer);
 ```
@@ -19,5 +20,5 @@ addQuestion(ActiveQuestions question, int answer);
 ```c#
 getLatestQuestion();
 ```
-> Returns Tuple<string, ActiveQuestions, int>
+> Returns Tuple<DataUser, ActiveQuestions, int>
 > Grabs the most recent questions data.
