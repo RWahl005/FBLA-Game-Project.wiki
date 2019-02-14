@@ -1,3 +1,5 @@
+**This entire page is Deprecated. Tuple no longer has a current use within the code however is free to use for any purpose you need it for.**
+
 The Tuple script is a way to store 3 variables in one. It is used to save the game data.
 
 ## Usage
