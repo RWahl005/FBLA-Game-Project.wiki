@@ -15,9 +15,11 @@ First get the round you want to get the results for.
 ```c#
 DataRound dr = sd.getLatestRound();
 ```
-Then get the players.
+Then get the player or ai car.
 ```c#
-List<DataPlayer>
+DataPlayer dps = dr.getDataPlayerByUser(DataUser);
+// In this example I will use the player.
+Data Player dps = dr.getDataPlayerByUser(DataUser.Player);
 ```
 ## Storing Data in the game.
 ### How to store the data.
